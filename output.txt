@@ -1,0 +1,35 @@
+PS C:\Users\VICTUS\Documents\MY COLLEGE\SEMESTER 4\AI Practicum> & C:/Users/VICTUS/AppData/Local/Programs/Python/Python38/python.exe "c:/Users/VICTUS/Documents/MY COLLEGE/SEMESTER 4/AI Practicum/meet-10/main.py"
+Populasi Awal:
+Individu 1: [0, 1, 0, 0, 0]
+Individu 2: [0, 0, 0, 1, 0]
+Individu 3: [0, 0, 1, 0, 0]
+Individu 4: [1, 0, 0, 0, 1]
+Individu 5: [0, 1, 1, 0, 1]
+Individu 6: [1, 1, 1, 1, 1]
+Individu 7: [1, 0, 1, 0, 1]
+Individu 8: [0, 0, 1, 0, 0]
+Individu 9: [0, 0, 0, 1, 1]
+Individu 10: [1, 0, 1, 0, 1]
+
+Nilai Fitness:
+Individu 1: Fitness = 0
+Individu 2: Fitness = 90
+Individu 3: Fitness = 0
+
+Parent Terpilih:
+Parent 1: individu4
+Parent 2: individu3
+
+Anak Hasil Crossover:
+Anak 1: [1, 1, 0, 0, 1]
+Anak 2: [0, 0, 1, 1, 0]
+
+Anak Setelah Mutasi:
+Anak 1 (Uniform Mutation): [0, 0, 1, 1, 0]
+Anak 2 (Uniform Mutation): [1, 0, 0, 1, 0]
+Nilai Fitness Terbaik (Total Keuntungan): 125
+Total Ukuran: 14
+Barang Terpilih:
+-Barang2
+-Barang4
+-Barang5
